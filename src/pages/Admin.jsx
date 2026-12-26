@@ -1071,8 +1071,7 @@ function ResourcesContentEditor() {
 								</label>
 								<button
 									type="button"
-									className="btn btn-cta-secondary"
-									style={{ padding: "4px 12px", fontSize: "0.85rem" }}
+									className="btn btn-danger"
 									onClick={() => removeLink(link.id)}
 								>
 									Remove
@@ -1513,9 +1512,8 @@ function SortableEventRow({
 			<td>
 				<button
 					type="button"
-					className="btn btn-rainbow"
+					className="btn btn-secondary"
 					onClick={() => handleEditClick(event)}
-					style={{ marginRight: "var(--spacing-sm)" }}
 				>
 					Edit
 				</button>
@@ -1523,14 +1521,13 @@ function SortableEventRow({
 					type="button"
 					className="btn btn-danger"
 					onClick={() => handleDelete(event.id)}
-					style={{ marginRight: "var(--spacing-sm)" }}
 				>
 					Delete
 				</button>
 				{event.is_published ? (
 					<button
 						type="button"
-						className="btn btn-primary"
+						className="btn btn-secondary"
 						onClick={() => handleTogglePublished(event)}
 					>
 						Unpublish
@@ -1538,7 +1535,7 @@ function SortableEventRow({
 				) : (
 					<button
 						type="button"
-						className="btn btn-primary"
+						className="btn btn-secondary"
 						onClick={() => handleTogglePublished(event)}
 					>
 						Publish
@@ -2526,9 +2523,8 @@ function UsersSection() {
 										<div style={{ display: "flex", gap: "8px" }}>
 											<button
 												type="button"
-												className="btn btn-primary"
+												className="btn btn-secondary"
 												onClick={() => handleResetPassword(userRecord.id)}
-												style={{ minWidth: "140px" }}
 											>
 												Reset Password
 											</button>
@@ -2536,7 +2532,6 @@ function UsersSection() {
 												type="button"
 												className="btn btn-danger"
 												onClick={() => handleDelete(userRecord.id)}
-												style={{ minWidth: "140px" }}
 											>
 												Delete
 											</button>
@@ -3012,9 +3007,8 @@ function SortableBoardMemberRow({ member, handleEditClick, handleDelete }) {
 			<td>
 				<button
 					type="button"
-					className="btn btn-rainbow"
+					className="btn btn-secondary"
 					onClick={() => handleEditClick(member)}
-					style={{ marginRight: "var(--spacing-sm)" }}
 				>
 					Edit
 				</button>
@@ -3097,8 +3091,8 @@ function SortableNewsCard({ post, onTogglePublished }) {
 			</div>
 			<button
 				type="button"
-				className={post.is_published ? "btn btn-danger" : "btn btn-rainbow"}
-				style={{ fontSize: "0.8rem", padding: "4px 10px", whiteSpace: "nowrap", flexShrink: 0 }}
+				className={post.is_published ? "btn btn-secondary" : "btn btn-primary"}
+				style={{ flexShrink: 0 }}
 				onClick={() => onTogglePublished(post.id, post.source, !post.is_published)}
 			>
 				{post.is_published ? "Hide" : "Show"}
@@ -3613,7 +3607,6 @@ function BoardMembersSection() {
 								type="button"
 								onClick={() => setImageUrl("")}
 								className="btn btn-secondary"
-								style={{ fontSize: "0.875rem", padding: "0.5rem 1rem" }}
 							>
 								Remove Image
 							</button>
@@ -3913,7 +3906,6 @@ function NewsletterSection() {
 										className="btn btn-danger"
 										onClick={() => handleDelete(sub.id)}
 										disabled={deletingId === sub.id}
-										style={{ fontSize: "0.8rem", padding: "4px 10px" }}
 									>
 										{deletingId === sub.id ? "Deleting…" : "Delete"}
 									</button>
